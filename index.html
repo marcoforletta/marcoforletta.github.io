@@ -147,6 +147,7 @@
   <nav>
     <a href="#about">About</a>
     <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
     <a href="#policy">Policy</a>
     <a href="#code">Code</a>
   </nav>
@@ -178,6 +179,7 @@
     <div style="margin-left: 10px; margin-bottom:5px;">
       with <span class="author" conjunction=" and" max="9"></span>,
       <span class="year"></span>,
+      <span class="if status"><span class="status"></span> at </span>
       <span class="if journal"><span class="journal" style="font-style: italic;"></span></span>
       <span class="if !journal"><span class="type" style="font-style: italic;"></span></span>
     </div>
@@ -185,12 +187,17 @@
 
   <section id="research">
     <h2>Research</h2>
-    <div class="bibtex_display" bibtextypekey="ARTICLE"></div>
+    <div class="bibtex_display" pubtype="^wp$"></div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="bibtex_display" pubtype="^journal$"></div>
   </section>
 
   <section id="policy">
     <h2>Policy</h2>
-    <div class="bibtex_display" bibtextypekey="TECHREPORT"></div>
+    <div class="bibtex_display" pubtype="^policy$"></div>
   </section>
 
   <section id="code">
@@ -200,7 +207,7 @@
 
   <div class="footer">
     <a class="url" href="https://orcid.org/0009-0007-4551-0986">ORCiD 0009-0007-4551-0986</a> | &copy; 2026 Marco
-    Forletta. Last updated: September 2026.
+    Forletta. Last updated: December 2026.
   </div>
 
 </body>
