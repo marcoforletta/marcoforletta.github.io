@@ -15,10 +15,13 @@ The site is a single static page. GitHub Pages serves it from the `dev` branch. 
 | `pic.jpg` | Profile photo. |
 | `logo.png`, `apple-touch-icon.png` | Browser and phone icons. |
 | `_config.yml` | Site title and description for GitHub Pages. |
+| `js/` | Local copies of bibtex-js 1.0.0, jQuery 3.2.1 and moment.js 2.22.2, which build the paper lists. |
 
 ## How the paper lists work
 
-The page loads the bibtex-js library (version 1.0.0, from jsdelivr). In the visitor's browser, the library reads `publications.bib` and fills the three paper sections. Nothing is generated in advance.
+The page loads the bibtex-js library (version 1.0.0) and the two libraries it needs, jQuery and moment.js, from the `js/` folder. In the visitor's browser, bibtex-js reads `publications.bib` and fills the three paper sections. Nothing is generated in advance.
+
+The page loads no script from other sites. bibtex-js fetches jQuery and moment.js from public CDNs only when the page has not loaded them already, so keep the three `<script>` tags in `index.html` in their current order: jQuery, moment.js, then bibtex-js.
 
 Two parts of `index.html` control the output:
 
