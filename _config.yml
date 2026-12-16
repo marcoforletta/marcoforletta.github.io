@@ -1,2 +1,4 @@
 title: Marco Forletta
 description: Economist
+exclude:
+  - README.md
